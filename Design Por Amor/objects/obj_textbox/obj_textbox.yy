@@ -9,8 +9,8 @@
   "name":"obj_textbox",
   "overriddenProperties":[],
   "parent":{
-    "name":"Objects",
-    "path":"folders/Objects.yy",
+    "name":"Controles",
+    "path":"folders/Objects/Controles.yy",
   },
   "parentObjectId":null,
   "persistent":false,

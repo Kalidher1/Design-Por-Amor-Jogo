@@ -4,3 +4,4 @@ current_text = ""
 typist = scribble_typist()
 typist.sound_per_char(snd_type,5,0.8,1.2)
 typist.in(0.8,0.2)
+pretendente_atual = ""
