@@ -33,8 +33,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_verde",
-    "path":"sprites/spr_verde/spr_verde.yy",
+    "name":"spr_buttons",
+    "path":"sprites/spr_buttons/spr_buttons.yy",
   },
   "spriteMaskId":null,
   "visible":false,

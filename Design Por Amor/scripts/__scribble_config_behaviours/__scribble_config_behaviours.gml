@@ -196,7 +196,7 @@
 #macro SCRIBBLE_THAI_GRAVE_ACCENTS_ARE_ZWSP  false
 
 //Whether to perform the following Unicode substitutions to fix copy-pasted text from e.g. Google Docs:
-// Ellipsis            … U+2026   ->   Three full stops . U+002E
+// Ellipsis            ... U+2026   ->   Three full stops . U+002E
 // En dash             – U+2013   ->   Hyphen           - U+002D
 // Em dash             — U+2014   ->   Hyphen           - U+002D
 // Horizontal bar      ― U+2015   ->   Hyphen           - U+002D

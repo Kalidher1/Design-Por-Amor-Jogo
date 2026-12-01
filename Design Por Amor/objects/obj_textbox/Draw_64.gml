@@ -17,6 +17,14 @@ if (textbox = 1){
 	draw_set_font(fnt_textbox)
 	
     if (global.dialogue[current_line][3] != noone){
+        if (global.dialogue[current_line][3] = "Narrador"){draw_set_color(c_gray)}
+        if (global.dialogue[current_line][3] = global.nome){draw_set_color(c_black)}
+        if (global.dialogue[current_line][3] = "April"){draw_set_color(c_ltgray)}
+        if (global.dialogue[current_line][3] = "Bo"){draw_set_color(c_aqua)}
+        if (global.dialogue[current_line][3] = "Jamie"){draw_set_color(c_orange)}
+        if (global.dialogue[current_line][3] = "René"){draw_set_color(c_lime)}
+        if (global.dialogue[current_line][3] = "William"){draw_set_color(c_maroon)}
+        
         draw_text(_x1 + 60, _y1 - 50, global.dialogue[current_line][3])
     }
     

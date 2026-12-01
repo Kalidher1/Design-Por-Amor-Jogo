@@ -1497,7 +1497,7 @@ function __scribble_gen_2_parser()
                 
                 #endregion
             }
-            else if (SCRIBBLE_UNDO_UNICODE_SUBSTITUTIONS && (_glyph_ord == 0x2026)) //Replace ellipsis … with three full stops (periods)
+            else if (SCRIBBLE_UNDO_UNICODE_SUBSTITUTIONS && (_glyph_ord == 0x2026)) //Replace ellipsis ... with three full stops (periods)
             {
                 //Figure out how much we need to copy and if we need to resize the target buffer
                 var _copy_size = _buffer_length - buffer_tell(_string_buffer);
