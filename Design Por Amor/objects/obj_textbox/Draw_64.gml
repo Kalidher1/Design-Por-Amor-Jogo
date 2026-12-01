@@ -4,9 +4,11 @@
 
 if (array_length(global.dialogue) <= current_line){textbox = 0}
 if (textbox = 1){
-		
-    pretendente_atual = global.dialogue[current_line][2]
-    draw_sprite_ext(pretendente_atual, 0, _x2 - 260,_y1 + 60,0.7,0.7,0,c_white,1)
+    
+    if (global.dialogue[current_line][2] != noone){
+        pretendente_atual = global.dialogue[current_line][2]
+        draw_sprite_ext(pretendente_atual, 0, _x2 - 260,_y1 + 60,0.17,0.17,0,c_white,1)
+    }
     
 	draw_sprite_ext(spr_textbox,0,_x1 + 27, _y1 - 70, 2.7, 0.5, 0, c_white, 1)
 	
@@ -14,17 +16,19 @@ if (textbox = 1){
 	
 	draw_set_font(fnt_textbox)
 	
+    if (global.dialogue[current_line][3] != noone){
+        draw_text(_x1 + 60, _y1 - 50, global.dialogue[current_line][3])
+    }
+    
 	var scribble_object = scribble(global.dialogue[current_line][0])
 	scribble_object.starting_format("fnt_textbox",global.dialogue[current_line][1])
 	scribble_object.wrap(_x2 - 300)
 	scribble_object.animation_speed(0.5)
-	scribble_object.draw(_x1 + 60, _y1 - 40, typist)
-	
+	scribble_object.draw(_x1 + 60, _y1 - 10, typist)
+    
 	if (keyboard_check_pressed(vk_enter) or mouse_check_button_pressed(mb_left)) 
 	{
 		current_line += 1
 	}
-	
-
-    
-}else{current_line = 0}
+}
+else{current_line = 0}
