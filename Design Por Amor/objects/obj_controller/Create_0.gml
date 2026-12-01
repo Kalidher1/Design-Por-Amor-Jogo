@@ -2,7 +2,8 @@ global.dialogue = ""
 global.timer = 0
 global.resolutionScale = 2
 global.nome = ""
-debug = true
+global.pronome = "e"
+debug = false
 
 //Atributos
 global.software = 0

@@ -37,5 +37,5 @@
     "path":"sprites/spr_verde/spr_verde.yy",
   },
   "spriteMaskId":null,
-  "visible":true,
+  "visible":false,
 }

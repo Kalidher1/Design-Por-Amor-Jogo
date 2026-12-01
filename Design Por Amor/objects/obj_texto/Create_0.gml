@@ -1,0 +1,1 @@
+texto = "Design por Amor"
