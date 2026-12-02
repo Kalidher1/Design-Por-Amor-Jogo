@@ -14,8 +14,8 @@
   ],
   "name":"rm_veteranos",
   "parent":{
-    "name":"Rooms",
-    "path":"folders/Rooms.yy",
+    "name":"Introdução",
+    "path":"folders/Rooms/Introdução.yy",
   },
   "parentRoom":null,
   "physicsSettings":{

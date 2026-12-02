@@ -14,8 +14,8 @@
   ],
   "name":"rm_nome",
   "parent":{
-    "name":"Rooms",
-    "path":"folders/Rooms.yy",
+    "name":"Introdução",
+    "path":"folders/Rooms/Introdução.yy",
   },
   "parentRoom":null,
   "physicsSettings":{

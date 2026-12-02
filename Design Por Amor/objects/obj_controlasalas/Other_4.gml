@@ -51,3 +51,29 @@ if (room = rm_veteranos){
     obj_textbox.current_line = 0
     obj_textbox.textbox = 1
 }
+
+if (room = rm_mapa){
+    global.dialogue = [
+        ["Primeira aula do novo semestre! Qual optativa você vai fazer hoje?",c_white,noone,"Narrador"]
+    ]
+    
+    obj_textbox.current_line = 0
+    obj_textbox.textbox = 1
+}
+
+if (room = rm_diagramacao){
+    global.dialogue = [
+        ["Você se atrasa um pouco para a aula e se senta no primeiro lugar vazio que encontra, ansiose para descobrir as maravilhas do mundo da impressão.",c_white,noone,"Narrador"],
+        ["Por ter chego tarde você perde 10 de vitalidade por conta do olhar feio do seu professor, mas em compensação por ter prestado muitíssima atenção.",c_white,noone,"Narrador"],
+        ["Mas em compensação por ter prestado muitíssima atenção (pelo medo de gerar antipatia com quem vai te avaliar), você ganha [c_red]+2 de diagramação![/color]",c_white,noone,"Narrador"],
+        ["Ao seu lado um dos seus veteranos trabalha em um projeto de xilogravura.",c_white,noone,"Narrador"],
+        ["Nossa, essa placa deve ter dado um trabalhão...",c_white,spr_william,global.nome],
+        ["E vai continuar dando se eu não conseguir me concentrar *suspira*...ah, eu lembro de você da acolhida hoje mais cedo! Bom te ver.",c_white,spr_william,"William"],
+        ["Hmmm...sabe, isso pode parecer estranho, mas acho que você pode me ajudar. Estou desde o início da aula com algo na mente, não paro de martelar isso na minha cabeça...",c_white,spr_william,"William"],
+        [ $"{global.nome}, eu estava pensando, na época em que os métodos de impressão se resumiam aos que estou usando agora, artesanais",c_white,spr_william,"William"],
+        ["O que os impediam de ser considerados realmente design?",c_white,spr_william,"William"]
+    ]
+    
+    obj_textbox.current_line = 0
+    obj_textbox.textbox = 1
+}

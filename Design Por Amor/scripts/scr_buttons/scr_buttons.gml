@@ -35,19 +35,19 @@ function show_buttons(b1 = noone,b2 = noone,b3 = noone,b4 = noone,b5 = noone){
     show_debug_message("RODEI")
     
     if (b1 != noone){
-        instance_create_depth(1366/2,768/2 - 200,0,b1)   
+        instance_create_layer(1366/2,768/2 - 200,"Instances",b1)   
     }
     if (b2 != noone){
-        instance_create_depth(1366/2,768/2 - 100,0,b2)   
+        instance_create_layer(1366/2,768/2 - 100,"Instances",b2)   
     }
     if (b3 != noone){
-        instance_create_depth(1366/2,768/2 - 0,0,b3)   
+        instance_create_layer(1366/2,768/2 - 0,"Instances",b3)   
     }
     if (b4 != noone){
-        instance_create_depth(1366/2,768/2 + 100,0,b4)   
+        instance_create_layer(1366/2,768/2 + 100,"Instances",b4)   
     }
     if (b5 != noone){
-        instance_create_depth(1366/2,768/2 + 200,0,b5)   
+        instance_create_layer(1366/2,768/2 + 200,"Instances",b5)   
     }
 }
 
