@@ -3,6 +3,8 @@
   "%Name":"obj_elogio",
   "eventList":[
     {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":3,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
+    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":0,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
+    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":8,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
   ],
   "managed":true,
   "name":"obj_elogio",
@@ -33,9 +35,9 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_buttons",
-    "path":"sprites/spr_buttons/spr_buttons.yy",
+    "name":"spr_op_pretendente",
+    "path":"sprites/spr_op_pretendente/spr_op_pretendente.yy",
   },
   "spriteMaskId":null,
-  "visible":false,
+  "visible":true,
 }

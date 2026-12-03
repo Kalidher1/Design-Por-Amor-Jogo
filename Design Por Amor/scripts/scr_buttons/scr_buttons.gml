@@ -35,20 +35,26 @@ function show_buttons(b1 = noone,b2 = noone,b3 = noone,b4 = noone,b5 = noone){
     show_debug_message("RODEI")
     
     if (b1 != noone){
-        instance_create_layer(1366/2,768/2 - 200,"Instances",b1)   
+        instance_create_layer(1366/2,768/2 - 240,"Instances",b1)   
     }
     if (b2 != noone){
-        instance_create_layer(1366/2,768/2 - 100,"Instances",b2)   
+        instance_create_layer(1366/2,768/2 - 120,"Instances",b2)   
     }
     if (b3 != noone){
         instance_create_layer(1366/2,768/2 - 0,"Instances",b3)   
     }
     if (b4 != noone){
-        instance_create_layer(1366/2,768/2 + 100,"Instances",b4)   
+        instance_create_layer(1366/2,768/2 + 120,"Instances",b4)   
     }
     if (b5 != noone){
-        instance_create_layer(1366/2,768/2 + 200,"Instances",b5)   
+        instance_create_layer(1366/2,768/2 + 240,"Instances",b5)   
     }
+}
+
+function show_buttons_pretendentes(b1,b2){
+
+    instance_create_layer(1366/2,768/2 + 160,"Instances",b1)   
+    instance_create_layer(1366/2,768/2 + 280,"Instances",b2)   
 }
 
 function clear_buttons(){

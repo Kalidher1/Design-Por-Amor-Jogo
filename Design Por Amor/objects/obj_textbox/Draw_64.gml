@@ -7,7 +7,7 @@ if (textbox = 1){
     
     if (global.dialogue[current_line][2] != noone){
         pretendente_atual = global.dialogue[current_line][2]
-        draw_sprite_ext(pretendente_atual, 0, _x2 - 260,_y1 + 60,0.17,0.17,0,c_white,1)
+        draw_sprite_ext(pretendente_atual, 0, 1366/2,768/2+240,0.19,0.19,0,c_white,1)
     }
     
 	draw_sprite_ext(spr_textbox,0,_x1 + 27, _y1 - 70, 2.7, 0.5, 0, c_white, 1)
@@ -15,7 +15,9 @@ if (textbox = 1){
 	draw_sprite_ext(spr_mouse,round(0.5 * sin(global.timer * 0.07) + 0.5),_x2 - 170,_y1 + 60,0.7,0.7,0,c_white,1)
 	
 	draw_set_font(fnt_textbox)
-	
+    draw_set_halign(fa_left)
+    draw_set_valign(fa_top)
+    
     if (global.dialogue[current_line][3] != noone){
         if (global.dialogue[current_line][3] = "Narrador"){draw_set_color(c_gray)}
         if (global.dialogue[current_line][3] = global.nome){draw_set_color(c_black)}

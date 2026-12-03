@@ -23,7 +23,7 @@
   ],
   "name":"spr_april",
   "nineSlice":null,
-  "origin":7,
+  "origin":9,
   "parent":{
     "name":"April",
     "path":"folders/Sprites/pretendentes/April.yy",
@@ -76,7 +76,7 @@
     "visibleRange":null,
     "volume":1.0,
     "xorigin":1240,
-    "yorigin":3508,
+    "yorigin":3270,
   },
   "swatchColours":null,
   "swfPrecision":0.5,

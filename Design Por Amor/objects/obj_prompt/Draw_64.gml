@@ -15,8 +15,8 @@
 	scribble_object.draw(_x1 + 60, _y1 - 40, typist)
 
     draw_set_font(fnt_textbox)
-    draw_text(_x1 + 400, _y1 - 40,  $"{keyboard_string}")
-    
+    draw_text(_x1 + 380, _y1 - 40,  $"{keyboard_string}")
+
     if (keyboard_check_pressed(vk_enter) or mouse_check_button_pressed(mb_left) and keyboard_string != "") 
     {
         global.nome = keyboard_string

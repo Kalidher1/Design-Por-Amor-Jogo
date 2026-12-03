@@ -2,6 +2,8 @@ draw_set_alpha(1)
 
 button_highlight_character(obj_mouse,5)
 
+draw_set_alpha(1) 
+
 draw_self()
 draw_set_colour(c_gray)
 draw_set_font(fnt_menu)
