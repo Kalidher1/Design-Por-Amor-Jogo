@@ -1,0 +1,1 @@
+if room = rm_fim{instance_destroy(self)}

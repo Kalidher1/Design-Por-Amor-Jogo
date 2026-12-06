@@ -1,5 +1,5 @@
 // Inherit the parent event
 event_inherited();
 
-image_yscale = 1.6
-image_xscale = 20
+image_yscale = 0.5
+image_xscale = 6

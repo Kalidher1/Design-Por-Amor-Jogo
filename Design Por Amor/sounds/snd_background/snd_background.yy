@@ -10,7 +10,7 @@
   "compression":3,
   "compressionQuality":9,
   "conversionMode":0,
-  "duration":241.1726,
+  "duration":202.33868,
   "exportDir":"",
   "name":"snd_background",
   "parent":{
@@ -22,5 +22,5 @@
   "resourceVersion":"2.0",
   "sampleRate":44100,
   "soundFile":"snd_background.mp3",
-  "volume":0.2,
+  "volume":0.3,
 }

@@ -35,8 +35,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_op_pretendente",
-    "path":"sprites/spr_op_pretendente/spr_op_pretendente.yy",
+    "name":"spr_buttons",
+    "path":"sprites/spr_buttons/spr_buttons.yy",
   },
   "spriteMaskId":null,
   "visible":true,

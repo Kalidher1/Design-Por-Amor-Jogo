@@ -12,11 +12,5 @@ global.estetica = 0
 global.experimentacao = 0
 global.precisao = 0
 
-/*
-//Relação
-global.rene = 0
-global.william = 0
-global.jamie = 0
-global.bo = 0
-global.april = 0
- */
+global.def_color = #4B2D6D
+global.escolheu = false

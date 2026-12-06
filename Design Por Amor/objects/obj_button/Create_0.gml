@@ -1,7 +1,7 @@
 text = ""
 played = false
-image_xscale = 5
-image_yscale = 1.3
+image_xscale = 1.5
+image_yscale = 0.5
 alvo = noone
 texto = noone
 valor = noone
