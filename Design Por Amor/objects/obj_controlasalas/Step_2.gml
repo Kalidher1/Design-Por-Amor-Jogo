@@ -1,3 +1,5 @@
+if (room = rm_start){room_goto(rm_menu)}
+
 #region Introdução
 
 if (room = rm_nome and obj_textbox.textbox = 0 and trigger1 = false){
@@ -232,7 +234,7 @@ if (room = rm_software and obj_textbox.textbox = 0 and t3 = 0 and !instance_exis
     
 }
 
-if (room = rm_software and obj_textbox.textbox = 0 and t3 = 1 and !instance_exists(obj_button)){
+if (room = rm_software and obj_textbox.textbox = 0 and !instance_exists(obj_button) and !instance_exists(obj_fade) and t4 = 1){
     instance_create_layer(x,y,"Fade",obj_fade)
     obj_fade.target = rm_cantina
 }
@@ -262,7 +264,7 @@ if (room = rm_william and obj_textbox.textbox = 0 and !instance_exists(obj_butto
     obj_elogio.valor = 1
     obj_elogio.text = "É um meme, pra falar a verdade eu não entendo muito bem a graça, as vezes parece que as \ninformações hoje em dia são rápidas demais e muito focadas em 'hitar' para serem realmente..."
     obj_elogio.texto = [
-        ["É um meme, pra falar a verdade eu não entendo muito bem a graça, as vezes parece que as informações hoje em dia são rápidas demais e muito focadas em “hitar” para serem realmente entendidas e apreciadas.",global.def_color,spr_william,global.nome],
+        ["É um meme, pra falar a verdade eu não entendo muito bem a graça, as vezes parece que as informações hoje em dia são rápidas demais e muito focadas em 'hitar' para serem realmente entendidas e apreciadas.",global.def_color,spr_william,global.nome],
         ["Eu também não entendo muito bem essas piadas do pessoal mais novo, gosto dos bons e velhos trocadilhos hahaha. Querem ouvir um?",global.def_color,spr_william_corado,"William"],
         ["+1 de diagramação",#FF3128,noone,"Narrador"],
         ["Parece que sua opinião te rendeu uma boa companhia para o intervalo… E mais uma dúzia de piadas de tiozão.",global.def_color,noone,"Narrador"]
@@ -286,7 +288,7 @@ if (room = rm_bo and obj_textbox.textbox = 0 and !instance_exists(obj_button) an
     obj_falarmerda.texto = [
         ["Não esperava esse pensamento retrógrado vindo de você, da última vez que eu chequei roupas não tinham gênero!",global.def_color,spr_bo_chateade,"Bo"],
         ["E até parece que vou ligar pra uma roupa ser 'bonitinha' ou não, me poupe!",global.def_color,spr_bo_chateade,"Bo"],
-        ["‐1 de precisão",#FFd402,noone,"Narrador"],
+        ["-1 de precisão",#FFd402,noone,"Narrador"],
         ["Parece que você perdeu uma chance e um lugar para lanchar, melhor refletir sobre suas visões de estética e gênero.",global.def_color,noone,"Narrador"]
     ]
     
@@ -420,6 +422,12 @@ if (room = rm_calourada and global.escolheu = true and obj_textbox.textbox = 0){
     instance_create_layer(0,0,"Fade",obj_fade)
     obj_fade.target = rm_fim
 }
+
+
+#endregion
+#region Tutorial
+if (room = rm_tutorial1 and mouse_check_button_pressed(mb_left)){room_goto(rm_tutorial2)}
+if (room = rm_tutorial2 and mouse_check_button_pressed(mb_left)){room_goto(rm_menu)}
 
 
 #endregion

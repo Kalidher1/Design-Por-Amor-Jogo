@@ -148,7 +148,7 @@ if (room = rm_estetica){
         global.dialogue = [
             ["Você chega atrasada na aula porque se perdeu olhando a arquitetura do prédio, examinando cada entalhe e curva nos materiais.",global.def_color,noone,"Narrador"],
             ["A professora não te repreende pois aparentemente isso acontece com muitos alunos novos, então você consegue assistir ao restante da aula com tranquilidade e admiração.",global.def_color,noone,"Narrador"],
-            ["+2 de estética para você e por todas as imagens deslumbrantes viajando na sua mente. ",global.def_color,noone,"Narrador"],
+            ["+2 de estética para você e por todas as imagens deslumbrantes viajando na sua mente. ",#93C353,noone,"Narrador"],
             ["Sua concentração é interrompida com o barulho de unhas batendo raivosamente na mesa ao lado.",global.def_color,noone,"Narrador"],
             ["Com licença... Está tudo bem?",global.def_color,spr_rene_chateada,global.nome],
             [ $"Ah, é você {global.nome}, te vi na acolhida hoje de manhã.",global.def_color,spr_rene_chateada,"René"],
@@ -160,7 +160,7 @@ if (room = rm_estetica){
         global.dialogue = [
             ["Você chega atrasado na aula porque se perdeu olhando a arquitetura do prédio, examinando cada entalhe e curva nos materiais.",global.def_color,noone,"Narrador"],
             ["A professora não te repreende pois aparentemente isso acontece com muitos alunos novos, então você consegue assistir ao restante da aula com tranquilidade e admiração.",global.def_color,noone,"Narrador"],
-            ["+2 de estética para você e por todas as imagens deslumbrantes viajando na sua mente. ",global.def_color,noone,"Narrador"],
+            ["+2 de estética para você e por todas as imagens deslumbrantes viajando na sua mente. ",#93C353,noone,"Narrador"],
             ["Sua concentração é interrompida com o barulho de unhas batendo raivosamente na mesa ao lado.",global.def_color,noone,"Narrador"],
             ["Com licença... Está tudo bem?",global.def_color,spr_rene_chateada,global.nome],
             [ $"Ah, é você {global.nome}, te vi na acolhida hoje de manhã.",global.def_color,spr_rene_chateada,"René"],

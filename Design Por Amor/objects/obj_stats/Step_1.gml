@@ -1,1 +1,1 @@
-if room = rm_fim{instance_destroy(self)}
+if room = rm_calourada{instance_destroy(self)}
