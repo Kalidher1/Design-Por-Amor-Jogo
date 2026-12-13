@@ -109,6 +109,7 @@
     {"id":{"name":"obj_prot_masc","path":"objects/obj_prot_masc/obj_prot_masc.yy",},},
     {"id":{"name":"obj_prot_nb","path":"objects/obj_prot_nb/obj_prot_nb.yy",},},
     {"id":{"name":"obj_rene","path":"objects/obj_rene/obj_rene.yy",},},
+    {"id":{"name":"obj_restart","path":"objects/obj_restart/obj_restart.yy",},},
     {"id":{"name":"obj_software","path":"objects/obj_software/obj_software.yy",},},
     {"id":{"name":"obj_start","path":"objects/obj_start/obj_start.yy",},},
     {"id":{"name":"obj_stats","path":"objects/obj_stats/obj_stats.yy",},},

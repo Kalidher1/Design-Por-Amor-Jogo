@@ -231,10 +231,32 @@ if (room = rm_software and obj_textbox.textbox = 0 and t3 = 0 and !instance_exis
             ["Agora você só precisa ficar sem dormir à noite esperando uma chance de conversar com elu.",global.def_color,noone,"Narrador"]
         ]
     }
+    if (global.pronome = "Ela/Dela"){
+        obj_elogio.texto = [
+            ["Sinceramente, fiquei um pouco perdida, são muitas coisas pra assimilar logo de cara, mas acho que vou me acostumar com o tempo.",global.def_color,spr_april,global.nome],
+            ["Vou tentar começar a praticar em casa minhas ilustrações nos programas, devo ir pegando jeito!",global.def_color,spr_april,global.nome],
+            ["Hah, fico feliz em encontrar outra alma curiosa pelo âmbito tecnológico por aqui e não usa o Chat gpt pra se limpar.",global.def_color,spr_april_corade,"April"],
+            ["Se precisar de companhia e for de madrugada, óbvio, você pode, hm, me mandar mensagem.",global.def_color,spr_april_corade,"April"],
+            ["+1 de software",#5b95b3,noone,"Narrador"],
+            ["Mandou bem! Um convite para estudar já é mais um passo perto do convite para a calourada!",global.def_color,noone,"Narrador"],
+            ["Agora você só precisa ficar sem dormir à noite esperando uma chance de conversar com elu.",global.def_color,noone,"Narrador"]
+        ]
+    }
+    if (global.pronome = "Ele/Dele"){
+        obj_elogio.texto = [
+            ["Sinceramente, fiquei um pouco perdido, são muitas coisas pra assimilar logo de cara, mas acho que vou me acostumar com o tempo.",global.def_color,spr_april,global.nome],
+            ["Vou tentar começar a praticar em casa minhas ilustrações nos programas, devo ir pegando jeito!",global.def_color,spr_april,global.nome],
+            ["Hah, fico feliz em encontrar outra alma curiosa pelo âmbito tecnológico por aqui e não usa o Chat gpt pra se limpar.",global.def_color,spr_april_corade,"April"],
+            ["Se precisar de companhia e for de madrugada, óbvio, você pode, hm, me mandar mensagem.",global.def_color,spr_april_corade,"April"],
+            ["+1 de software",#5b95b3,noone,"Narrador"],
+            ["Mandou bem! Um convite para estudar já é mais um passo perto do convite para a calourada!",global.def_color,noone,"Narrador"],
+            ["Agora você só precisa ficar sem dormir à noite esperando uma chance de conversar com elu.",global.def_color,noone,"Narrador"]
+        ]
+    }
     
 }
 
-if (room = rm_software and obj_textbox.textbox = 0 and !instance_exists(obj_button) and !instance_exists(obj_fade) and t4 = 1){
+if (room = rm_software and obj_textbox.textbox = 0 and !instance_exists(obj_button) and !instance_exists(obj_fade) and t3 = 1){
     instance_create_layer(x,y,"Fade",obj_fade)
     obj_fade.target = rm_cantina
 }
